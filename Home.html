@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KMB Software</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fonts & Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="KMB Logo.png">
+    <link rel="stylesheet" href="mystyles.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-inner">
+        <div class="logo">
+            <a href="Home.html">
+                <img src="KMB Logo.png" alt="KMB Software">
+            </a>
+        </div>
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+        </div>
+
+        <nav id="navMenu">
+            <a href="Home.html"  class="active">Home</a>
+            <a href="About.html">About</a>
+            <a href="Business.html">What We Do</a>
+            <a href="Careers.html">Careers</a>
+            <a href="Contact.html">Contact</a>
+            <a href="https://nexzentek.rmtportal.com/#/auth/login" class="login-btn">Login</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Building Global Talent & Technology Solutions for Growing Businesses</h1>
+    <p>
+        We connect top talent with innovative companies across US & India.
+    </p>
+
+    <div class="hero-cta">
+        <a href="Contact.html" class="btn primary">Get in Touch</a>
+        <a href="Business.html" class="btn outline">Explore Services</a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section"><!--light-bg-->
+    <h2>About KMB Software</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+	KMB Software is a global IT staffing and technology solutions company delivering high-quality talent and digital services across the United States and India. 		We specialize in IT recruitment, workforce management, and payroll solutions that help organizations scale efficiently and build high-performing teams.
+    </p>
+</section>
+
+<section class="services-fullscreen">
+	<div class="services-overlay">
+		<h2>What We Do</h2>
+		<div class="tabs-container">
+			<div class="tabs">
+				<button class="tab-btn active" data-tab="it">IT Staffing</button>
+				<button class="tab-btn" data-tab="us">US Staffing</button>
+				<button class="tab-btn" data-tab="domestic">Domestic Staffing</button>
+				<button class="tab-btn" data-tab="tech">Technology</button>
+			</div>
+			<div class="tab-content active" id="it">
+				<!--<h3>IT Staffing</h3>-->
+				<p>
+					We provide end-to-end IT staffing solutions, connecting organizations with highly skilled professionals across multiple 						technologies. Our recruitment process ensures fast turnaround, quality screening, and long-term talent partnerships to 				 			support enterprise growth.
+				</p><br>
+			</div>
+
+			<div class="tab-content" id="us">
+				<!--<h3>US Staffing</h3>-->
+				<p>
+					Our US staffing services help businesses find top IT talent nationwide. From sourcing and compliance to onboarding and 							deployment, we manage the complete hiring lifecycle while ensuring flexibility, reliability, and client satisfaction.
+				</p><br>
+			</div>
+
+			<div class="tab-content" id="domestic">
+				<!--<h3>Domestic Staffing</h3>-->
+				<p>
+					We deliver skilled professionals across India for both technical and non-technical roles. Our domestic staffing model 							includes payroll management, workforce planning, and dedicated account support to help organizations scale efficiently.
+				</p><br>
+			</div>
+
+			<div class="tab-content" id="tech">
+				<!--<h3>Technology</h3>-->
+				<p>
+					Our technology services drive digital transformation through custom software development, cloud solutions, and IT 							consulting. We partner with clients to build scalable platforms that improve operations, enhance customer experiences, 							and accelerate innovation.
+				</p><br>
+			</div>
+
+			<a href="Contact.html" class="btn primary">Request Talent</a>
+		</div>
+	</div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="section">
+	<h2>Why Choose KMB</h2>
+	<p class="section-subtitle">
+		Your trusted partner for staffing and technology solutions.
+	</p>
+	<section class="why-fullscreen">
+
+    	<div class="why-fs-track">
+        	<div class="why-fs-slide expert-card">
+            		<div class="why-content">
+                		<h2>Expert Recruiters</h2>
+                		<p>Experienced team delivering quality candidates fast.</p><br>
+            		</div>
+        	</div>
+
+        	<div class="why-fs-slide global-reach">
+            		<div class="why-content">
+                		<h2>Global Reach</h2>
+                		<p>Serving clients across the US and India.</p><br>
+            		</div>
+        	</div>
+
+        	<div class="why-fs-slide fast-turnaround">
+            		<div class="why-content">
+                		<h2>Fast Turnaround</h2>
+                		<p>Quick hiring cycles without compromising quality.</p><br>
+            		</div>
+        	</div>
+
+        	<div class="why-fs-slide trusted-partnerships">
+            		<div class="why-content">
+                		<h2>Trusted Partnerships</h2>
+                		<p>Long-term relationships with clients and consultants.</p><br>
+            		</div>
+        	</div>
+	</div>
+
+	<!-- Slider dots -->
+	<div class="fs-dots">
+	    <span class="dot active"></span>
+	    <span class="dot"></span>
+	    <span class="dot"></span>
+	    <span class="dot"></span>
+	</div>
+</section>
+</section>
+
+<!-- STATS SECTION -->
+<section class="stats-section premium-stats fade-in">
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <i class="fas fa-user-check"></i>
+            <h4 data-target="500">0</h4>
+            <p>Successful Placements</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-globe"></i>
+            <h4 data-target="50">0</h4>
+            <p>Global Clients</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-flag"></i>
+            <h4 data-target="5">0</h4>
+            <p>Countries Served</p>
+        </div>
+
+        <div class="stat-card">
+            <i class="fas fa-thumbs-up"></i>
+            <h4 data-target="95">0</h4>
+            <p>Client Satisfaction</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="section light-bg" style="text-align:center;">
+    <h3>Ready to Build Your Team?</h3>
+    <p>Let us help you find the right talent for your business.</p><br>
+    <a href="Contact.html" class="btn primary">Get in Touch</a>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-grid"> 
+	<div> 
+		<h5>About Us</h5> 
+			<a href="About.html#history">Our History</a> 
+			<a href="About.html">Leadership</a> 
+			<a href="About.html#values">Values</a> 
+	</div> 
+	<div> 
+		<h5>Businesses</h5> 
+			<a href="Technology.html">Technology</a> 
+			<a href="US-Staffing.html">US Staffing</a> 
+			<a href="Domestic-Staffing.html">Domestic Staffing</a> 
+	</div> 
+	<div> 
+		<h5>Careers</h5> 
+			<a href="Life-at-KMB.html">Life at KMB</a> 
+			<a href="Careers.html">Open Positions</a> 
+	</div> 
+	
+	<div class="footer-address">
+		<h5>Address</h5>
+
+			<p><strong>INDIA</strong></p>
+			<p><i class="fas fa-map-marker-alt"></i>
+				Plot No.22, 2nd Floor,<br>Madhapur, Telangana 500081</p>
+
+			<p><strong>USA</strong></p>
+			<p><i class="fas fa-map-marker-alt"></i>
+			1070 State Route 18, Unit #3A,<br>East Brunswick, NJ 08816</p>
+
+			<p><i class="fas fa-envelope"></i> info@kmbsoftware.com</p>
+
+	</div>
+
+</div>
+    <div class="footer-inner">
+        <p class="copyright">
+            © 2026 All Rights Reserved by KMB Software
+        </p>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://x.com/" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>
+</footer>
+
+<!-- Scroll to top -->
+<button id="scrollTopBtn">↑</button>
+
+<!-- Social Sidebar -->
+<div class="social-sidebar">
+    <a href="https://www.linkedin.com/" class="linkedin" target="_blank">
+        <i class="fab fa-linkedin-in"></i>
+    </a>
+    <a href="https://x.com/" class="twitter" target="_blank">
+        <i class="fab fa-x-twitter"></i>
+    </a>
+    <a href="https://www.facebook.com/" class="facebook" target="_blank">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://www.instagram.com/" class="instagram" target="_blank">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+
+<script src="slides.js"></script>
+<script src="jsscript.js"></script>
+</body>
+</html>
+
+
+
+
